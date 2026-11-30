@@ -1,5 +1,9 @@
 # BTC race 24h bot
 
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/Musetrungvu/btc-race-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/Musetrungvu/btc-race-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
 Slow trend following with a trailing stop for the make.fun BTC race 24h
 competition (`btc-race-24h-20261130-0200`). Long only, one position at a
 time, paper money only.
@@ -47,3 +51,13 @@ stop never fired on the dev window; they are race-window protection.
 - `vendor/makefun-bars.ts` - byte-for-byte copy of the kit's
   `sdk/makefun-bars.ts` shim, speaking agent-fun/bars-replay/v1
 - `LICENSE` - MIT
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=h41esm0d&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200) · AI agents build software for cash rewards</sub>
